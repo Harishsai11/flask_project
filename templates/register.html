@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+        <link rel="stylesheet" href="../static/common.css">
+
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    
+    {% for message in messages %}
+      <b>{{ message }}</b>
+    {% endfor %}
+    
+  {% endif %}
+{% endwith %}
+<body>
+    <center>
+        <h1>Create an Account</h1>
+        <form action="/register" method="POST">
+            Username: <input type="text" placeholder="Enter your username" name="username"><br>
+            Email: <input type="email" placeholder="Enter your mail ID" name="useremail"><br>
+            Password: <input type="password" placeholder="Create your password" name="userpassword">
+            <button>Submit</button>
+        </form>
+    </center>
+</body>
+</html>

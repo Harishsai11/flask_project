@@ -1,0 +1,88 @@
+body {
+    background-color: #f4f6f9;
+    /* background-image: url('https://wallpapers.com/images/hd/gradient-blue-pictures-cic530dhznpb9mk5.jpg');
+    background-size: cover; */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.d-flex{
+    margin-right: 100px;
+}
+
+/* Navbar styling */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+}
+
+/* Brand */
+.navbar-brand {
+    font-weight: 600;
+    font-size: 20px;
+    color: #0d6efd !important;
+}
+
+/* Nav links */
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.dropdown-item {
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.dropdown-item:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Logout link */
+.navbar-nav .dropdown-item:last-child {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+.navbar-nav .dropdown-item:last-child:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Search bar */
+.form-control {
+    border-radius: 20px;
+}
+
+.btn-outline-success {
+    border-radius: 20px;
+}
+.hello{
+  margin-right: 150px;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px;
+    }
+}
+/* 
+h1 {
+    color: #ffffff;
+    text-shadow: -1px 2px 3px #070707c2;
+    margin-top: 250px;
+    font-size: 80px;
+    text-align: center;
+    font-family: sans-serif;
+} */

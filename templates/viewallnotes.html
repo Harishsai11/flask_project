@@ -1,0 +1,42 @@
+{% extends 'dashboard.html' %}
+
+{% block title %} 
+<title>View Notes</title> 
+{% endblock %}
+
+{% block addcss %}
+{{ super() }}
+<link rel="stylesheet" href="../static/viewallnotes.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <h1>All Notes</h1>
+
+    <table>
+        <tr>
+            <th>Notes ID</th>
+            <th>Title</th>
+            <th>Date</th>
+            <th>View</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+
+        {% for note in notes %}
+        <tr>
+            <td>{{ note[0] }}</td>
+            <td>{{ note[1] }}</td>
+            <td>{{ note[2] }}</td>
+            <td><a href="{{url_for('viewnotes', n_id = note[0])}}">View</a></td>
+            <td><a href="{{url_for('updatenotes', n_id = note[0])}}">Update</a></td>
+            <td><a href="{{url_for('deletenotes', n_id = note[0])}}">Delete</a></td>
+
+        </tr>
+        {% endfor %}
+
+    </table>
+</div>
+
+{% endblock %}

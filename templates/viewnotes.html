@@ -1,0 +1,25 @@
+{% extends 'dashboard.html' %}
+
+{% block title %} <title>Add Notes</title> {% endblock %}
+
+{% block addcss %}
+{{ super() }}
+<link rel="stylesheet" href="../static/add_notes.css">
+{% endblock %}
+
+{% block content %}
+<center>
+<h1>Note Details</h1>
+</center>
+<div class="note-container">
+    <h2>{{notesdata[3]}}</h2>
+        
+        <label>Title</label>
+        <input type="text" name="title" value="{{notesdata[1]}}" readonly>
+
+        <label>Description</label>
+        <textarea name="content" readonly>{{notesdata[2]}}</textarea>
+        <a href="{{url_for('viewallnotes')}}"><button>Back</button></a>
+    </div>
+    
+{% endblock %}

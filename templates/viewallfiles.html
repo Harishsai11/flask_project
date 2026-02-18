@@ -1,0 +1,42 @@
+{% extends 'dashboard.html' %}
+
+{% block title %} 
+<title>View Files</title> 
+{% endblock %}
+
+{% block addcss %}
+{{ super() }}
+<link rel="stylesheet" href="../static/viewallnotes.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <h1>All Files</h1>
+
+    <table>
+        <tr>
+            <th>File ID</th>
+            <th>File Name</th>
+            <th>Created at</th>
+            <th>View</th>
+            <th>Download</th>
+            <th>Delete</th>
+        </tr>
+
+        {% for f in files %}
+        <tr>
+            <td>{{ f[0] }}</td>
+            <td>{{ f[1] }}</td>
+            <td>{{ f[2] }}</td>
+            <td><a href="{{ url_for('viewfile', f_id=f[0]) }}">View</a></td>
+            <td><a href="{{ url_for('downloadfile', f_id=f[0]) }}">Download</a></td>
+            <td><a href="{{ url_for('deletefile', f_id=f[0]) }}">Delete</a></td>
+
+        </tr>
+        {% endfor %}
+
+    </table>
+</div>
+
+{% endblock %}

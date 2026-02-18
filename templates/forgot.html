@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../static/common.css">
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    
+    {% for message in messages %}
+      <b>{{ message }}</b>
+    {% endfor %}
+    
+  {% endif %}
+{% endwith %}
+<body>
+    <div class="container">
+        <h2>Forgot Password?</h2>
+        <form action="/forgotpassword" method="POST">
+            <input type="email" placeholder="Email" required name="Email">
+            <button type="submit">Send OTP</button>
+        </form>
+        </div>
+</body>
+</html>
